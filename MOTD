@@ -1,15 +1,19 @@
-Fall has arrived early! There are lots of new things in both the Graveyard and Necropolis, as well as the corrupted skeleton cave.
+The seasons seem to be arriving earlier and earlier. Something could be influencing that... Anyway, welcome to Winter!
 
 New Things:
-- Curved Zipline (spring-based physics)
-- Rapid-Fire Antimatter Gun
-- Tree leaves and falling orange leaves
-- Snap turn will stay on/off even when restarting your game
-- Campfire + Tent props
-- Fall Cosmetics
-- Better player name visibility
-- Cave Drawings
+- Zipline up stairs/better ziplines
+- Speedometer cosmetic
+- Reworked umbrella
+- Body affects dynamic water
+- Larger hut/holiday tree
+- Moving platforms move the player
+- Snowballs
+- Better ragdoll spawning
+- Moving computer keys
+- Winter cosmetics
+- Mic settings
 
 Bug Fixes:
-- HUGE performance improvements
-- Fixed cosmetics disappearing in the wardrobe
+- Fixed floating cosmetics
+- Fixed health text
+- Better aim with Antimatter Guns
