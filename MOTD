@@ -1,19 +1,17 @@
-The seasons seem to be arriving earlier and earlier. Something could be influencing that... Anyway, welcome to Winter!
+Some updates to the Winter update have been made.
 
 New Things:
-- Zipline up stairs/better ziplines
-- Speedometer cosmetic
-- Reworked umbrella
-- Body affects dynamic water
-- Larger hut/holiday tree
-- Moving platforms move the player
-- Snowballs
-- Better ragdoll spawning
-- Moving computer keys
-- Winter cosmetics
-- Mic settings
+- Drawing
+- Grabbable corrupted skeletons
+- Horror is harder
+- Laser sights
+- Better reporting (audio + ID database)
+- Improvements to the anti-cheat
+- Speaker icons on leaderboard
+- Lead developer tag
+- Skeletons are speedier
 
 Bug Fixes:
-- Fixed floating cosmetics
-- Fixed health text
-- Better aim with Antimatter Guns
+- Fixed some visual cosmetic issues
+- Snowballs are easier to throw
+- Fixed anticheat not constantly checking for mod launchers
